@@ -7,5 +7,5 @@
 
 # Organization
 
-* [Workplan]()
-* [Logbook]()
+* [Workplan](https://github.com/jocelynthode/undertow-native-doc/wiki/Workplan)
+* [Logbook](https://github.com/jocelynthode/undertow-native-doc/wiki/Logbook)

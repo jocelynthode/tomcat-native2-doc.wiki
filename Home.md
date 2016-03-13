@@ -1,9 +1,9 @@
 # Deadlines
 
-* [] 18.03.2015: First Draft of presentation
-* [] 24.03.2015: Initial plan +Initial Presentation
-* [ ] TBD : Presentation 2
-* [ ] ~ 06.2015: Final hand-in
+* [ ] 18.03.2016: First Draft of presentation
+* [ ] 24.03.2016: Initial plan + Initial Presentation
+* [ ]  12.05.2016: Presentation 2
+* [ ] ~ 15.06.2015: Final hand-in
 
 # Organization
 

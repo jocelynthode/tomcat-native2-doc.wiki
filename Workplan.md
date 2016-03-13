@@ -10,7 +10,7 @@ Initial plan | 4
 TBD | TBD
 **DEADLINE 2: 12.05.2016** | **TBD**
 TBD | TBD
-**DEADLINE 3: ~ 15.06.2015** | **TBD**
+**DEADLINE 3: ~ 15.06.2016** | **TBD**
 **TOTAL** | **TBD**
 
 NOTE: These estimates are just an approximation, and will probably change over time

@@ -16,4 +16,5 @@ Build Undertow alone and play with the given examples. Work with Redhat by email
 
 ## Week 3 (14.03-20.03)
 
-Undertow with OpenSSL is now building successfully. Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. Start working on the presentation's slides due for March 18th
+Undertow with OpenSSL is now building successfully. 
+Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. Start working on the presentation's slides due for March 18th

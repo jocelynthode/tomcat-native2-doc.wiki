@@ -11,3 +11,6 @@ Setup of the different git repositories, download of the code, read the doc and 
 
 ## Week 3 (14.03-20.03)
 ### Second meeting
+
+Start working on the presentation. and fix some problems to be able to build the openssl2 branch on undertow.
+Take a look at the parts that need to be removed in tc-native

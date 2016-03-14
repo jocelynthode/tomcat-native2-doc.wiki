@@ -6,11 +6,13 @@ Nothing, project is chosen
 ## Week 2 (07.03-13.03)
 ### First meeting
 
-Setup of the different git repositories, download of the code, read the doc and start playing with Undertow and tomcat-native
+Setup of the different git repositories, download of the code, read the doc and start playing with Undertow, ssl-experiments and tomcat-native.
 
+### Later in the week
+
+Learn more about Tomcat, JBoss and Java EE in general.
+Build Undertow alone and play with the given examples. Work with Redhat by email to help build Undertow with ssl-experiments. Ask them more explanation about the current state of SSL in tomcat and Undertow and what has to be done in our project.
 
 ## Week 3 (14.03-20.03)
-### Second meeting
 
-Start working on the presentation. and fix some problems to be able to build the openssl2 branch on undertow.
-Take a look at the parts that need to be removed in tc-native
+Undertow with OpenSSL is now building successfully. Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. Start working on the presentation's slides due for March 18th

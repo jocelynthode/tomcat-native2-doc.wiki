@@ -12,9 +12,13 @@ Setup of the different git repositories, download of the code, read the doc and 
 
 Learn more about Tomcat, JBoss and Java EE in general.
 
-Build Undertow alone and play with the given examples. Work with Redhat by email to help build Undertow with ssl-experiments. Ask them more explanation about the current state of SSL in tomcat and Undertow and what has to be done in our project.
+Build Undertow alone and play with the given examples. Work with Redhat by email to help build Undertow with ssl-experiments. 
+
+Ask them more explanation about the current state of SSL in tomcat and Undertow and what has to be done in our project.
 
 ## Week 3 (14.03-20.03)
 
 Undertow with OpenSSL is now building successfully. 
-Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. Start working on the presentation's slides due for March 18th
+
+Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. 
+Start working on the presentation's slides due for March 18th

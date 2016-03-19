@@ -30,7 +30,7 @@ Does this mean that we should refactor some code of tomcat-native to use OpenSSL
 * the Nio/Nio2 connector with tomcat's OpenSSL JSSE implementation, which would use JNIs to OpenSSL offered by tomcat-native (with no dependency to the APR)
 
 ?
-### Tomcat-native for Undertow
+## Tomcat-native for Undertow
 In short, the goal is to use OpenSSL instead of the native JSSE implementation in Undertow.
 To achieve this goal, we want to refactor tomcat-native to make it compatible both with Undertow and Tomcat.
 * Since Tomcat and Tomcat-native can both use JSSE for SSL, does this mean that we want to reuse Tomcat's JSSE implementation for OpenSSL (`org.apache.tomcat.util.net.jsse.JSSEImplementation`) ? (_TODO: compare ssl-experiments with this to see if we understand correcty_)

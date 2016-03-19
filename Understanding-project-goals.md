@@ -1,4 +1,4 @@
-# Draft of our (potentially wrong) findings
+# Documentation of the project goals (draft)
 ## Tomcat Native
 * 1.2.0 (28.10.2015) is first release containing direct communication with SSL (OpenSSL BIO)
 * From which commit do the development of OpenSSL BIO start ? [ef71627f1eec](https://github.com/apache/tomcat-native/commit/ef71627f1eec4f6df2f50fb7f605a5a765f9a840) ?
@@ -28,3 +28,5 @@ Does this mean that we should refactor some code of tomcat-native to use OpenSSL
 * the Nio/Nio2 connector with tomcat's OpenSSL JSSE implementation, which would use JNIs to OpenSSL offered by tomcat-native (with no dependency to the APR)
 
 ?
+### Tomcat-native for Undertow
+We want 

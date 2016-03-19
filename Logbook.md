@@ -23,4 +23,6 @@ Undertow with OpenSSL is now building successfully.
 Take a deeper look into tomcat-native and guess how much work is needed to keep OpenSSL without the APR. 
 Start working on the presentation's slides due for March 18th
 
-19.03 : Rework the presentation slides and continue looking at tomcat-native source code
+19.03 : Rework the presentation slides based on the feedback received by email and continue looking at tomcat-native source code. 
+
+Wrote a project goals page to clarify the project goals

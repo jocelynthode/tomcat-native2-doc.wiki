@@ -1,5 +1,7 @@
-# Documentation of the project goals (draft)
+# Project goals in details (draft)
 ## Tomcat Native
+
+**Is the following completely irrelevant ?**
 * 1.2.0 (28.10.2015) is first release containing direct communication with SSL (OpenSSL BIO)
 * From which commit do the development of OpenSSL BIO start ? [ef71627f1eec](https://github.com/apache/tomcat-native/commit/ef71627f1eec4f6df2f50fb7f605a5a765f9a840) ?
 
@@ -10,7 +12,7 @@ One of the goal of our project is to trim some JNIs to APR that we don't need in
 According to our understanding, APR JNIs contain APIs for:
 
 1. OpenSSL crypto functions
-2. Sockets managed by APR that can be encrypted using OpenSSL
+2. Sockets managed by APR encrypted internally using OpenSSL
 3. Other stuff
 
 Should we only keep 1 ? or 1 and 2 ?
@@ -29,4 +31,7 @@ Does this mean that we should refactor some code of tomcat-native to use OpenSSL
 
 ?
 ### Tomcat-native for Undertow
-We want 
+In short, the goal is to use OpenSSL instead of the native JSSE implementation in Undertow.
+To achieve this goal, we want to refactor tomcat-native to make it compatible both with Undertow and Tomcat.
+* Since Tomcat and Tomcat-native can both use JSSE for SSL, does this mean that we want to reuse Tomcat's JSSE implementation for OpenSSL (`org.apache.tomcat.util.net.jsse.JSSEImplementation`) ? (_TODO: compare ssl-experiments with this to see if we understand correcty_)
+* Assuming we have to keep the parts of Tomcat-native needed to use the APR connector in tomcat, this doesn't mean we have to implement another APR connector for Undertow right ? In Undertow, we only want to use OpenSSL through JSSE ?

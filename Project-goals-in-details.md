@@ -17,6 +17,7 @@ Our goal is to write our own JNIs for OpenSSL crypto functions and remove everyt
 
 This will result in a new, non-backward compatible version of tomcat-native (tomcat-native2 ?), providing OpenSSL bindings for tomcat's OpenSSL JSSE implementation.
 
+Tomcat-native includes OpenSSL support since 1.2.x, and we should only look at version 1.2.4+. We plan to start from version 1.2.5 for now.
 ## Tomcat-native for Undertow
 In short, the goal is to use OpenSSL instead of the native JSSE implementation in Undertow.
 To achieve this goal, we want to refactor tomcat-native to make it compatible both with Undertow and Tomcat.

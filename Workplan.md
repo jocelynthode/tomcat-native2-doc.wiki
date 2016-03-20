@@ -24,7 +24,7 @@ Implement more security options for OpenSSL | 6
 Write the report | 15
 Final presentation | 15
 **DEADLINE 5: ~ 10.06.2016** | **30**
-**TOTAL** | **TBD**
+**TOTAL** | **170**
 
 NOTE: These estimates are just an approximation, and will probably change over time
 	

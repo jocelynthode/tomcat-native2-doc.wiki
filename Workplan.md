@@ -13,18 +13,19 @@ Understand which code is currently needed for Tomcat OpenSSL JSSE engine | 10
 Write the JNIs for OpenSSL and replace the ones from the APR | 25
 Remove all code related to the APR from tc-native | 10
 **DEADLINE 2: 10.04.2016** | **45**
-Understand how JSSE is used in Tomcat and Undertow | 10
+Understand how Tomcat and Undertow use Java sockets and the JSSE SSL engine| 10
 Understand how the JSSE OpenSSL engine works in Tomcat and how it could work in Undertow | 10
 Adapt Tomcat-native to make it work both with Tomcat and Undertow | 25
-**DEADLINE 3: 15.05.2016** | **45**
+**DEADLINE 3: 08.05.2016** | **45**
+Benchmark with Red Hat the resulting Tomcat-Native when used with Tomcat and Undertow | 8
 Implement support for the OpenSSL handshake callback | 10
 Implement support for large frames | 10
 Implement more security options for OpenSSL | 6
-**DEADLINE 4: 29.05.2016** | **26**
+**DEADLINE 4: 29.05.2016** | **34**
 Write the report | 15
 Final presentation | 15
 **DEADLINE 5: ~ 10.06.2016** | **30**
-**TOTAL** | **170**
+**TOTAL** | **178**
 
 NOTE: These estimates are just an approximation, and will probably change over time
 	

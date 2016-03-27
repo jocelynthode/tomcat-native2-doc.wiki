@@ -26,3 +26,13 @@ Start working on the presentation's slides due for March 18th
 19.03 : Rework the presentation slides based on the feedback received by email and continue looking at tomcat-native source code. 
 
 Wrote a project goals page to clarify the project goals
+
+## Week 4 (21.03-28.03)
+
+21.03 : Final rework of the slides
+
+23.03 : Initial presentation to Rémy Maucherat on Hangout.
+
+24.03 : Initial Presentation in Neuchâtel
+
+The rest of the week was dedicated to work on the Initial plan using feedback received during the presentation in Neuchâtel.

@@ -1,4 +1,4 @@
-Task		| estimated Hours 
+Task		| Time estimate (hours)
 --------------- | --------------- 
 ~~Set git repositories up~~ | 1
 ~~Search the documentation~~ | 2

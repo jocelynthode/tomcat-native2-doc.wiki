@@ -4,7 +4,7 @@ Task		| estimated Hours
 ~~Search the documentation~~ | 2
 ~~Study doc and code~~ | 8
 ~~Prepare initial presentation~~ | 4
-~~**DEADLINE 0.5: 18.03.2016**~~ | **17**
+~~**DEADLINE 0.5: 18.03.2016**~~ | **15**
 ~~Improve presentation~~ | 1
 ~~Presentation rehearsal~~ | 2
 ~~Write initial plan~~ | 4
@@ -25,7 +25,7 @@ Implement more security options for OpenSSL | 6
 Write the report | 10
 Final presentation | 10
 **DEADLINE 5: ~ 10.06.2016** | **20**
-**TOTAL** | **168**
+**TOTAL** | **166**
 
 NOTE: These estimates are just an approximation, and will probably change over time
 	

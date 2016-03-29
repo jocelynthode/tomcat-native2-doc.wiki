@@ -36,3 +36,7 @@ Wrote a project goals page to clarify the project goals
 24.03 : Initial Presentation in Neuchâtel
 
 The rest of the week was dedicated to work on the Initial plan using feedback received during the presentation in Neuchâtel.
+
+## Week 5 (29.03-05.04)
+
+We can now run Tomcat with Tomcat-native using OpenSSL. We're finding which files we should modify and/or remove.

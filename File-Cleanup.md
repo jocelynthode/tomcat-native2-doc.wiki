@@ -22,3 +22,4 @@ Here we list the different files we were able to remove from Tomcat and still ha
 # Files we can't remove (yet?)
 
 * java/org/apache/tomcat/jni/Sockaddr.java
+* java/org/apache/tomcat/jni/FileInfo.java

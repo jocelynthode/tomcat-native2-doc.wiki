@@ -6,7 +6,12 @@ Here we list the different files we were able to remove from Tomcat and still ha
 * java/org/apache/tomcat/jni/Address.java
 * java/org/apache/tomcat/jni/Directory.java
 * java/org/apache/tomcat/jni/File.java
+* java/org/apache/tomcat/jni/Global.java
+* java/org/apache/tomcat/jni/Local.java
+* java/org/apache/tomcat/jni/Lock.java
 * java/org/apache/tomcat/jni/Mmap.java
+* java/org/apache/tomcat/jni/Multicast.java
+* java/org/apache/tomcat/jni/OS.java
 * java/org/apache/tomcat/jni/Shm.java
 * java/org/apache/tomcat/jni/SSLSocket.java
 * java/org/apache/tomcat/jni/Socket.java
@@ -17,7 +22,7 @@ Here we list the different files we were able to remove from Tomcat and still ha
 * java/org/apache/tomcat/jni/User.java
 * java/org/apache/tomcat/util/net/AprEndpoint.java
 * java/org/apache/tomcat/util/net/AprSSLSupport.java
-* test/org/apache/tomcat/util/net/TestXxxEndpoint.java
+* test/org/apache/tomcat/util/net/TestXxxEndpoint.java  
 
 # Files we can't remove (yet?)
 

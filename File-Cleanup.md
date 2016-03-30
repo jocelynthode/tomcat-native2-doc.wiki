@@ -5,6 +5,7 @@ Here we list the different files we were able to remove from Tomcat and still ha
 * java/org/apache/coyote/http11/Http11AprProtocol.java
 * java/org/apache/tomcat/jni/Address.java
 * java/org/apache/tomcat/jni/Directory.java
+* java/org/apache/tomcat/jni/File.java
 * java/org/apache/tomcat/jni/Mmap.java
 * java/org/apache/tomcat/jni/Shm.java
 * java/org/apache/tomcat/jni/SSLSocket.java

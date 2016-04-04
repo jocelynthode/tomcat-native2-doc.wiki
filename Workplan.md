@@ -9,7 +9,7 @@ Task		| Time estimate (hours)
 ~~Presentation rehearsal~~ | 2
 ~~Write initial plan~~ | 4
 ~~**DEADLINE 1: 27.03.2016**~~ | **7**
-Understand which code is currently needed for Tomcat OpenSSL JSSE engine | 10
+~~Understand which code is currently needed for Tomcat OpenSSL JSSE engine~~ | 10
 Write the JNIs for OpenSSL and replace the ones from the APR | 25
 Remove all code related to the APR from tc-native | 10
 **DEADLINE 2: 10.04.2016** | **45**

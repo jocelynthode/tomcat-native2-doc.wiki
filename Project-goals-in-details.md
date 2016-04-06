@@ -29,3 +29,5 @@ To achieve this goal, we want to refactor tomcat-native to make it compatible bo
 * Since Tomcat and Undertow can both use JSSE for SSL, we should take a look at Tomcat's JSSE implementation for OpenSSL (`org.apache.tomcat.util.net.jsse.JSSEImplementation`) and compare it with Undertow's ssl-experiments.
 
 * Note that the code in ssl-experiments is based on tc-native, but some functions are renamed and there are some new ones. For example: 
+in SSLExperiments in ssl.c `makeSSLContext` corresponds to `make` in tomcat-native in sslcontext.c 
+or, `T_OPENSSL(jint, initialize) (JNIEnv *e, jobject o, jstring openSSLPath)` is a new one in ssl.c of SSLExperiments

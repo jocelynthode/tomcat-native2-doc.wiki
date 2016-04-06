@@ -20,3 +20,8 @@ Functions like : apr_thread_mutex_lock
 
 ## Rewrite structures
 Structure which needs to be rewriten are for example, apr_status_t, apr_mutex_t, apr_size_t, apr_pool_t, apr_array_header_t etc.
+
+
+# Remove more functions 
+* info.c : tcn_load_ainfo_class and fill_ainfo
+* sslutils.c : make_socket

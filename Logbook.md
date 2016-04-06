@@ -40,3 +40,13 @@ The rest of the week was dedicated to work on the Initial plan using feedback re
 ## Week 5 (29.03-05.04)
 
 We can now run Tomcat with Tomcat-native using OpenSSL. We're finding which files we should modify and/or remove.
+
+We removed a lot of classes and function useless when not using the APR connector in both Tomcat and Tomcat Native
+
+
+## Week 5 (06.04-13.04)
+06.04:
+We ran Tomcat tests that are linked to OpenSSL and our modified Tomcat and Tomcat Native still passed them.
+We now start removing APR and picking some code from APR and/or rewriting some parts so that we can drop APR altogether.
+
+

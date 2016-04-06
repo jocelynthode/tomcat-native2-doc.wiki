@@ -22,7 +22,10 @@ Tomcat-native includes OpenSSL support since 1.2.x, and we should only look at v
 Note that tc-native depends on APR, but not APR-Util. It doesn't use the crypto functions provided by APR-Util, but uses its own bindings for OpenSSL. However some APR features are used in these bindings.
 
 The resulting tc-native must be compatible with Linux, OSX Windows, HPUX and Solaris. However, we can get help from Jean-Frederic Clere for supporting the last 2 platforms.
+
 ## Tomcat-native for Undertow
 In short, the goal is to use OpenSSL instead of the native JSSE implementation in Undertow.
 To achieve this goal, we want to refactor tomcat-native to make it compatible both with Undertow and Tomcat.
 * Since Tomcat and Undertow can both use JSSE for SSL, we should take a look at Tomcat's JSSE implementation for OpenSSL (`org.apache.tomcat.util.net.jsse.JSSEImplementation`) and compare it with Undertow's ssl-experiments.
+
+* Note that the code in ssl-experiments is based on tc-native, but some functions are renamed and there are some new ones

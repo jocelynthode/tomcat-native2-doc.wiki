@@ -28,4 +28,4 @@ In short, the goal is to use OpenSSL instead of the native JSSE implementation i
 To achieve this goal, we want to refactor tomcat-native to make it compatible both with Undertow and Tomcat.
 * Since Tomcat and Undertow can both use JSSE for SSL, we should take a look at Tomcat's JSSE implementation for OpenSSL (`org.apache.tomcat.util.net.jsse.JSSEImplementation`) and compare it with Undertow's ssl-experiments.
 
-* Note that the code in ssl-experiments is based on tc-native, but some functions are renamed and there are some new ones
+* Note that the code in ssl-experiments is based on tc-native, but some functions are renamed and there are some new ones. For example: 

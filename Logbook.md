@@ -49,4 +49,9 @@ We removed a lot of classes and function useless when not using the APR connecto
 We ran Tomcat tests that are linked to OpenSSL and our modified Tomcat and Tomcat Native still passed them.
 We now start removing APR and picking some code from APR and/or rewriting some parts so that we can drop APR altogether.
 
+09-10.04 : We removed a lot of apr and used a lot from ssl-experiments. We still have to include alpn.c, clientcert.c and options.c into tomcat-native.
+
+We are a bit late from the workplan.
+
+
 

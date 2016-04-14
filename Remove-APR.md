@@ -25,4 +25,4 @@ Structure which needs to be rewriten are for example, apr_status_t, apr_mutex_t,
 # Remove more functions 
 * info.c : tcn_load_ainfo_class and fill_ainfo
 * sslutils.c : make_socket
-* We removed Npn completely as it is deprecated/replaced by ALPN (https://www.imperialviolet.org/2013/03/20/alpn.html)[https://www.imperialviolet.org/2013/03/20/alpn.html] 
+* We removed Npn completely as it is deprecated/replaced by ALPN https://www.imperialviolet.org/2013/03/20/alpn.html

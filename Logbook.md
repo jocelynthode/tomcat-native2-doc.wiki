@@ -57,7 +57,9 @@ We are a bit late from the workplan.
 
 ## Week 6 (13.04-20.04)
 13.04: At first it wasn't clear if it would be better to link OpenSSL to tc-native at compilation (the current way in tc-native) or at runtime. After some discussion, RedHat told us they would prefer to link at runtime especially since most of the work needed to support this was already done in ssl-experiments.
+
 We started refactoring our code in a `dynload` branch.
 
 14.04: We went working at RedHat to speed up the completion of the first task. We could successfully compile and run the code without using the APR at all. However the code still requires some clean-up.
+
 In the afternoon we continued working on dynamic loading. The code now compiles but doesn't run.

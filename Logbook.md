@@ -44,13 +44,20 @@ We can now run Tomcat with Tomcat-native using OpenSSL. We're finding which file
 We removed a lot of classes and function useless when not using the APR connector in both Tomcat and Tomcat Native
 
 
-## Week 5 (06.04-13.04)
+## Week 5 (06.04-12.04)
 06.04:
 We ran Tomcat tests that are linked to OpenSSL and our modified Tomcat and Tomcat Native still passed them.
 We now start removing APR and picking some code from APR and/or rewriting some parts so that we can drop APR altogether.
 
-09-10.04: We removed a lot of apr and used a lot from ssl-experiments. We still have to include alpn.c, clientcert.c and options.c into tomcat-native.
+09-10.04: We removed a lot of APR and used a lot from ssl-experiments. We still have to include alpn.c, clientcert.c and options.c into tomcat-native.
 
 We are a bit late from the workplan.
 
 11.04: We went on removing code from APR and refactoring code of ssl-experiments. At the end of the day, the code was compiling and running again, with very little left of APR.
+
+## Week 6 (13.04-20.04)
+13.04: At first it wasn't clear if it would be better to link OpenSSL to tc-native at compilation (the current way in tc-native) or at runtime. After some discussion, RedHat told us they would prefer to link at runtime especially since most of the work needed to support this was already done in ssl-experiments.
+We started refactoring our code in a `dynload` branch.
+
+14.04: We went working at RedHat to speed up the completion of the first task. We could successfully compile and run the code without using the APR at all. However the code still requires some clean-up.
+In the afternoon we continued working on dynamic loading. The code now compiles but doesn't run.

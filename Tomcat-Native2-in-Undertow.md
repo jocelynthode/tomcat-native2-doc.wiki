@@ -11,3 +11,30 @@
 ## Only in TCN
 * SSL.getHandshakeCount
 * SSLContext.setVerify
+
+# classes in ssl-experiments and Tomcat
+## Similar
+* Authentication
+* Cipher
+* Encryption
+* EncryptionLevel
+* KeyExchange
+* MessageDigest
+* OpenSSLEngine
+* OpenSSLProtocols
+* OpenSSLProvider
+* OpenSSLCipherConfigurationParser
+* OpenSSlSession
+* OpenSSLSessionContext
+* OpenSSLSessionStats
+* OpenSslX509Certificate
+* Protocol
+* SSL - already cleaned a bit
+* SSLHostConfig
+
+## Missing in Tomcat
+* CipherSuiteConverter
+* OpenSSLContextSPI
+* OpenSSLServerSessionContext
+* ServerALPNCallback
+

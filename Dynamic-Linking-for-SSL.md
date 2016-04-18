@@ -12,5 +12,9 @@ We have taken the structures of Stuart's ssl-experiments. We now link every func
 ## What needs to be done
 We need to take advantages of dynamic linking. Right now it's only a prototype to test it. This is why we only support one version. Red Hat may possibly do it later based on our prototype.
 
+We need to add all missing symbols to the dynamic structure and test it.
+
+Finally we need to still compile if there are no SSLENgines, but output an error during initialization if we can't find one.
+
 ## Possible problems
 This could take some times away on our project. Right now we can compile Tomcat Native2. However it still isn't working when integrating Tomcat native2 in Tomcat. We have no idea why and debugging might take a lot of time.

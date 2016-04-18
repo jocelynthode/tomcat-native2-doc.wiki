@@ -13,7 +13,7 @@
 * SSLContext.setVerify
 
 # classes in ssl-experiments and Tomcat
-## Similar
+## Similar (in java.org.apache.tomcat.util.net.openssl or java.org.apache.tomcat.jni)
 * Authentication
 * Cipher
 * Encryption

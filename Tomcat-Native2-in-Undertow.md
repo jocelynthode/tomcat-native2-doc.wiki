@@ -29,7 +29,7 @@
 * OpenSSLSessionStats
 * OpenSslX509Certificate
 * Protocol
-* SSL - already cleaned a bit
+* SSL **- already cleaned a bit**
 * SSLHostConfig
 
 ## Missing in Tomcat

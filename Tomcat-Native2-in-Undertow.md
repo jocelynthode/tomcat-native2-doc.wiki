@@ -29,7 +29,7 @@
 * OpenSSLSessionStats
 * OpenSslX509Certificate
 * Protocol
-* SSL **- already cleaned a bit**
+* SSL **- already cleaned a bit we have to take some SNI functions**
 * SSLHostConfig
 
 ## Missing in Tomcat

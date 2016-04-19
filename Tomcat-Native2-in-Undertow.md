@@ -1,5 +1,8 @@
 # Tomcat Native2 in Undertow
 
+## How to do ?
+We plan on having everything set up in Tomcat at first for the Java classes. We would then require certain packages from Tomcat in Tomcat Native like java.org.apache.tomcat.{jni,util}
+
 ## Equivalent
 * UT: SSL.clearSSLContextOptions -> TCN: SSLContext.clearOptions
 * UT: SSL.setSSLVerify -> TCN: SSL.setVerify

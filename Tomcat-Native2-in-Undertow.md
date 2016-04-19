@@ -20,7 +20,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 ## Similar (in java.org.apache.tomcat.util.net.openssl or java.org.apache.tomcat.jni)
 * Authentication **- DONE**
 * Cipher **- We went with Tomcat way of putting OpenSSLAltNames. We also didn't change OpenSSlv3 to TLSv1. Some protocols are disabled in ssl-experiments**
-* Encryption
+* Encryption **- Some ciphers have been removed in ssl-experiments**
 * EncryptionLevel
 * KeyExchange
 * MessageDigest

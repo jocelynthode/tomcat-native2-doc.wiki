@@ -26,7 +26,6 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * MessageDigest **- DONE**
 * OpenSSLEngine
 * OpenSSLProtocols **- DONE. In Tomcat we use Constants class**
-* OpenSSLProvider
 * OpenSSLCipherConfigurationParser **- We kept Tomcat way. ssl-experiments moved cipher around and used system logger**
 * OpenSSlSession
 * OpenSSLSessionContext
@@ -40,6 +39,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * CipherSuiteConverter
 * OpenSSLServerSessionContext
 * ServerALPNCallback
+* OpenSSLProvider
 
 ## Missing in ssl-experiments
 * SSLContext (Maybe == SSLContextSpi)

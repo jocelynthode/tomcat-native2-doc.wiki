@@ -63,3 +63,7 @@ We started refactoring our code in a `dynload` branch.
 14.04: We went working at RedHat to speed up the completion of the first task. We could successfully compile and run the code without using the APR at all. However the code still requires some clean-up.
 
 In the afternoon we continued working on dynamic loading. The code now compiles but doesn't run.
+
+18.04 : We stopped working on Dynamic Linking. Reasons are explained in the dedicated wiki page. We started to write down every Class that were needed for Tomcat Native in both Undertow and Tomcat. We also found a bug with setCertificate
+
+19.04: We fixed the setCertificate bug. We merged most of the classes that needed work for Tomcat native to work in Undertow. For the rest we are not sure what to keep and have asked by email. We have to see if we're not missing Any class that we should use in Undertow from Tomcat or vice versa

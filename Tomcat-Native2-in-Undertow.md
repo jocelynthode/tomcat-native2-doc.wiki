@@ -34,7 +34,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * OpenSslX509Certificate **- ssl-experiments used OpenSSLContextSPI for the factory where as Tomcat used OpenSSLContext. Which way is the best ?**
 * Protocol **- DONE**
 * SSL **- already cleaned a bit we have to take some SNI functions**
-* SSLHostConfig
+* SSLHostConfig **- A lot of stuff removed in ssl-experiments. Also Constants seems to have been merged in SSL in ssl-experiments**
 
 ## Missing in Tomcat
 * CipherSuiteConverter

@@ -27,7 +27,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * OpenSSLEngine
 * OpenSSLProtocols
 * OpenSSLProvider
-* OpenSSLCipherConfigurationParser
+* OpenSSLCipherConfigurationParser **- We kept Tomcat way. ssl-experiments moved cipher around and used system logger**
 * OpenSSlSession
 * OpenSSLSessionContext
 * OpenSSLSessionStats

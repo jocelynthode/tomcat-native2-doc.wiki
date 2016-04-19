@@ -1,6 +1,6 @@
 # Tomcat Native2 in Undertow
 
-## How to do ?
+## Architecture
 We plan on having everything set up in Tomcat at first for the Java classes. We would then require certain packages from Tomcat in Tomcat Native like java.org.apache.tomcat.{jni,util}
 
 ## Equivalent

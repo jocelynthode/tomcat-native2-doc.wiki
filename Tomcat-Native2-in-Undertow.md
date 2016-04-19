@@ -38,11 +38,11 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 
 ## Missing in Tomcat
 * CipherSuiteConverter
-* OpenSSLContextSPI
+* OpenSSLContextSPI == OpenSSLContext
 * OpenSSLServerSessionContext
 * ServerALPNCallback
 
 ## Missing in ssl-experiments
 * SSLContext
-* OpenSSLContext
+* OpenSSLContext == OpenSSLContextSPI
 

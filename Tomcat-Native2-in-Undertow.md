@@ -4,6 +4,7 @@
 * UT: SSL.clearSSLContextOptions -> TCN: SSLContext.clearOptions
 * UT: SSL.setSSLVerify -> TCN: SSL.setVerify
 * UT: SSL.bufferAddress -> TCN: Buffer.address
+* UT: SSL.setCertificate -> TCN: SSLContext.setCertificateRaw (more or less)
 
 ## Only in UT
 * SSL.clearSSLOptions -> now imported as SSL.clearOptions

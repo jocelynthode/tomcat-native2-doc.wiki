@@ -44,7 +44,7 @@ We can now run Tomcat with Tomcat-native using OpenSSL. We're finding which file
 We removed a lot of classes and function useless when not using the APR connector in both Tomcat and Tomcat Native
 
 
-## Week 5 (06.04-12.04)
+## Week 6 (06.04-12.04)
 06.04:
 We ran Tomcat tests that are linked to OpenSSL and our modified Tomcat and Tomcat Native still passed them.
 We now start removing APR and picking some code from APR and/or rewriting some parts so that we can drop APR altogether.
@@ -55,7 +55,7 @@ We are a bit late from the workplan.
 
 11.04: We went on removing code from APR and refactoring code of ssl-experiments. At the end of the day, the code was compiling and running again, with very little left of APR.
 
-## Week 6 (13.04-20.04)
+## Week 7 (13.04-20.04)
 13.04: At first it wasn't clear if it would be better to link OpenSSL to tc-native at compilation (the current way in tc-native) or at runtime. After some discussion, RedHat told us they would prefer to link at runtime especially since most of the work needed to support this was already done in ssl-experiments.
 
 We started refactoring our code in a `dynload` branch.
@@ -68,4 +68,4 @@ In the afternoon we continued working on dynamic loading. The code now compiles 
 
 19.04: We fixed the setCertificate bug. We merged most of the classes that needed work for Tomcat native to work in Undertow. For the rest we are not sure what to keep and have asked by email. We have to see if we're not missing Any class that we should use in Undertow from Tomcat or vice versa
 
-## Week 6 (21.04-28.04)
+## Week 8 (21.04-28.04)

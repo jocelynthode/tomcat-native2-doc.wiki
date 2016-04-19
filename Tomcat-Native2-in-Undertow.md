@@ -31,7 +31,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * OpenSSlSession
 * OpenSSLSessionContext
 * OpenSSLSessionStats **- Kept the full Tomcat file. In ssl-experiments most of function calls were in SSL class. In Tomcat most are in SSLContext**
-* OpenSslX509Certificate
+* OpenSslX509Certificate **- ssl-experiments used OpenSSLContextSPI for the factory where as Tomcat used OpenSSLContext. Which way is the best ?**
 * Protocol
 * SSL **- already cleaned a bit we have to take some SNI functions**
 * SSLHostConfig
@@ -44,4 +44,5 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 
 ## Missing in ssl-experiments
 * SSLContext
+* OpenSSLContext
 

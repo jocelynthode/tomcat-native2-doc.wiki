@@ -30,7 +30,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * OpenSSLCipherConfigurationParser **- We kept Tomcat way. ssl-experiments moved cipher around and used system logger**
 * OpenSSlSession
 * OpenSSLSessionContext
-* OpenSSLSessionStats
+* OpenSSLSessionStats **- Kept the full Tomcat file. In ssl-experiments most of function calls were in SSL class. In Tomcat most are in SSLContext**
 * OpenSslX509Certificate
 * Protocol
 * SSL **- already cleaned a bit we have to take some SNI functions**

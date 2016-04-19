@@ -23,7 +23,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * Encryption **- Some ciphers have been removed in ssl-experiments. We keep them all for now.**
 * EncryptionLevel **- DONE**
 * KeyExchange **- Some key exchanges algos have been removed in ssl-experiments. Keep them all for now**
-* MessageDigest
+* MessageDigest **- DONE**
 * OpenSSLEngine
 * OpenSSLProtocols
 * OpenSSLProvider

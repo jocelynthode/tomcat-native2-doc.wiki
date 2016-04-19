@@ -67,3 +67,5 @@ In the afternoon we continued working on dynamic loading. The code now compiles 
 18.04 : We stopped working on Dynamic Linking. Reasons are explained in the dedicated wiki page. We started to write down every Class that were needed for Tomcat Native in both Undertow and Tomcat. We also found a bug with setCertificate
 
 19.04: We fixed the setCertificate bug. We merged most of the classes that needed work for Tomcat native to work in Undertow. For the rest we are not sure what to keep and have asked by email. We have to see if we're not missing Any class that we should use in Undertow from Tomcat or vice versa
+
+## Week 6 (21.04-28.04)

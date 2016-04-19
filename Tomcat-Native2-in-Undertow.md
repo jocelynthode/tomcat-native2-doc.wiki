@@ -25,7 +25,7 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 * KeyExchange **- Some key exchanges algos have been removed in ssl-experiments. Keep them all for now**
 * MessageDigest **- DONE**
 * OpenSSLEngine
-* OpenSSLProtocols
+* OpenSSLProtocols **- DONE. In Tomcat we use Constants class**
 * OpenSSLProvider
 * OpenSSLCipherConfigurationParser **- We kept Tomcat way. ssl-experiments moved cipher around and used system logger**
 * OpenSSlSession

@@ -47,3 +47,6 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 ## Renamed and Modified
 * OpenSSLContext == OpenSSLContextSPI
 
+
+## Action Plan
+We try to make Tomcat Native work in Undertow by importing the necessary classes. For the moment we have to import AprLifeCycleListener as a static class

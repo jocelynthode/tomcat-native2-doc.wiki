@@ -83,3 +83,4 @@ Besides, we also agreed on keeping a different SSLContext initialization mechani
 On Wednesday we went working at Redhat to do a rehearsal of our presentation in front of Jfclere, with Remy and Stuart in visio-conference. Later in the day, we succeeded in using tcn2 with Undertow, although it is still very hackish and only works with HTTP/1.1.
 
 ## Week 10 (07.05-14.05)
+07.05 : We refined the slides based on last week's feedback. We still have to refine the figures.

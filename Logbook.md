@@ -84,3 +84,5 @@ On Wednesday we went working at Redhat to do a rehearsal of our presentation in 
 
 ## Week 10 (07.05-14.05)
 07.05 : We refined the slides based on last week's feedback. We still have to refine the figures.
+
+09.05 : We made our TCN2 + Undertow example work with HTTP/1.1 and H2. The prototype is still "hackish".

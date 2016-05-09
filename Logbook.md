@@ -69,7 +69,7 @@ In the afternoon we continued working on dynamic loading. The code now compiles 
 19.04: We fixed the setCertificate bug. We merged most of the classes that needed work for Tomcat native to work in Undertow. For the rest we are not sure what to keep and have asked by email. We have to see if we're not missing Any class that we should use in Undertow from Tomcat or vice versa
 
 ## Week 8 (21.04-28.04)
-We looked at Undertow's code to see the differences between Undertow and Tomcat and listed these in the wiki. We also cleaned the last bit of NPN and corrected a regression to the setCertificate bug that was fixed last week.
+We looked at Undertow's code to see the differences between Undertow and Tomcat and listed these in the wiki. We also cleaned the last bit of NPN.
 
 At the end of the week we figured out what dependencies we need for Tomcat Native to work in Undertow. We added these and we started an example in Undertow to start a webserver with HTTPS using TCN2. This is not working yet.
 

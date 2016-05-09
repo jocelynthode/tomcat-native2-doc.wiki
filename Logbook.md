@@ -75,4 +75,11 @@ At the end of the week we figured out what dependencies we need for Tomcat Nativ
 
 ## Week 9 (29.04-06.05)
 
+Remy tried our APR-less prototype and it worked for him, with no performance loss compared to the original tc-native.
+
+We started working on the midpoint presentation. We re-used the diagram made for the initial plan, with some adaptations to make it readable in a slide. We sent the presentation draft to Redhat and modified it according to their feedback.
+Besides, we also agreed on keeping a different SSLContext initialization mechanism in tomcat-native and undertow, at least for now.
+
+On Wednesday we went working at Redhat to do a rehearsal of our presentation in front of Jfclere, with Remy and Stuart in visio-conference. Later in the day, we succeeded in using tcn2 with Undertow, although it is still very hackish and only works with HTTP/1.1.
+
 ## Week 10 (07.05-14.05)

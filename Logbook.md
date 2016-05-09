@@ -69,3 +69,7 @@ In the afternoon we continued working on dynamic loading. The code now compiles 
 19.04: We fixed the setCertificate bug. We merged most of the classes that needed work for Tomcat native to work in Undertow. For the rest we are not sure what to keep and have asked by email. We have to see if we're not missing Any class that we should use in Undertow from Tomcat or vice versa
 
 ## Week 8 (21.04-28.04)
+
+## Week 9 (29.04-06.05)
+
+## Week 10 (07.05-14.05)

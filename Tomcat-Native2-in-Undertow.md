@@ -51,8 +51,10 @@ We plan on having everything set up in Tomcat at first for the Java classes. We 
 ## Action Plan
 We try to make Tomcat Native work in Undertow by importing the necessary classes. For the moment we compile and manually install the jar containing the classes we need in Undertow, and we set these jars as a dependency for maven. We imported OpenSSLContextSPI in tomcat (only on the *undercat* branch) and modified it so it uses our classes.
 
-The OpenSSLServer example in Undertow now runs fine (on HTTP/1.1), but only when we run it manually:
+The OpenSSLServer example in Undertow now runs fine, but only when we run it directly:
 ```
 # In undertow/examples/target
 java "-Djava.library.path=$TCNATIVE/native/.libs" -cp alpn.jar:undertow-examples.jar io.undertow.examples.openssl.OpenSSLServer
 ```
+
+This doesn't work when with run it via `io.undertow.examples.Runner` because it has issues loading classes from the tomcat package (although they actually are in the final *jar* file). The `Runner` class is used when starting the examples with the `mvn exec:exec` command.

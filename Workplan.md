@@ -15,7 +15,7 @@ Task		| Time estimate (hours per student)
 **DEADLINE 2: 10.04.2016** | **45**
 ~~Understand how Tomcat and Undertow use Java sockets and the JSSE SSL engine~~| 10
 ~~Understand how the JSSE OpenSSL engine works in Tomcat and how it could work in Undertow~~ | 10
-Adapt Tomcat-native to make it work both with Tomcat and Undertow | 25
+~~Adapt Tomcat-native to make it work both with Tomcat and Undertow~~ | 25
 **DEADLINE 3: 08.05.2016** | **45**
 Benchmark with Red Hat the resulting Tomcat-Native when used with Tomcat and Undertow | 8
 Implement support for the OpenSSL handshake callback | 10

@@ -25,7 +25,7 @@ Implement support for large frames | 4
 Write the report | 10
 Final presentation | 10
 **DEADLINE 5: ~ 10.06.2016** | **20**
-**TOTAL** | **169 **
+**TOTAL** | **169**
 
 NOTE: These estimates are just an approximation, and will probably change over time
 	

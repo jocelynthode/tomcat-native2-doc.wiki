@@ -86,3 +86,6 @@ On Wednesday we went working at Redhat to do a rehearsal of our presentation in 
 07.05 : We refined the slides based on last week's feedback. We still have to refine the figures.
 
 09.05 : We made our TCN2 + Undertow example work with HTTP/1.1 and H2. The prototype is still "hackish".
+
+## Week 11 (15.05-22.05)
+16.05: We moved all the classes from Tomcat that were not needed in it to Tomcat Native 2, as well as importing the classes needed in Undertow. We tested our new library and everything seems to work.

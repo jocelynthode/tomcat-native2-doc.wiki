@@ -18,14 +18,15 @@ Task		| Time estimate (hours per student)
 ~~Adapt Tomcat-native to make it work both with Tomcat and Undertow~~ | 25
 **DEADLINE 3: 08.05.2016** | **45**
 Benchmark with Red Hat the resulting Tomcat-Native when used with Tomcat and Undertow | 8
+Merge OpenSSL 1.1 in Tomcat Native 2 | 5
 Implement support for the OpenSSL handshake callback | 10
 Implement support for large frames | 4
 ~~Experiment with Dynamic loading~~ | 15
-**DEADLINE 4: 29.05.2016** | **37**
+**DEADLINE 4: 29.05.2016** | **42**
 Write the report | 10
 Final presentation | 10
 **DEADLINE 5: ~ 10.06.2016** | **20**
-**TOTAL** | **169**
+**TOTAL** | **174**
 
 NOTE: These estimates are just an approximation, and will probably change over time
 	

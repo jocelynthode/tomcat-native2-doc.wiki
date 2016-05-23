@@ -89,3 +89,6 @@ On Wednesday we went working at Redhat to do a rehearsal of our presentation in 
 
 ## Week 11 (15.05-22.05)
 16.05: We moved all the classes from Tomcat that were not needed in it to Tomcat Native 2, as well as importing the classes needed in Undertow. We tested our new library and everything seems to work.
+
+## Week 12 (23.05-30.05)
+23.05 : We fixed the ability to use Alpn or not in TCN2. We also started to merge OpenSSL 1.1 in TCN2.

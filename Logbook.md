@@ -92,3 +92,16 @@ On Wednesday we went working at Redhat to do a rehearsal of our presentation in 
 
 ## Week 12 (23.05-30.05)
 23.05 : We fixed the ability to use Alpn or not in TCN2. We also started to merge OpenSSL 1.1 in TCN2.
+
+28.05 : We finished merging OpenSSL 1.1 in TCN2
+
+## Week 13 (31.05 - 06.06)
+
+01.06 : We started writing the presentation and put in place the skeleton of the final report.
+
+## Week 14 (07.06 - 14.06)
+
+Nothing was done this week due to the exams.
+
+## Week 15 (15.06 - 22.06)
+17.06 : We tested TCN2 to verify some possible memory leaks. For that we used h2load.
